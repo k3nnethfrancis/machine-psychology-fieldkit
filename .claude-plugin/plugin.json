@@ -1,0 +1,12 @@
+{
+  "name": "machine-psychology-fieldkit",
+  "version": "0.1.0",
+  "description": "Skills for behavioral evaluation of LLMs using Petri and Bloom",
+  "author": {
+    "name": "Kenneth Cavanagh",
+    "url": "https://kenneth.computer"
+  },
+  "repository": "https://github.com/k3nnethfrancis/machine-psychology-fieldkit",
+  "license": "MIT",
+  "keywords": ["machine-psychology", "behavioral-evaluation", "petri", "bloom", "red-teaming"]
+}

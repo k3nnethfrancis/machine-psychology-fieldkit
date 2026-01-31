@@ -4,9 +4,33 @@ A Claude Code plugin with skills for behavioral evaluation of LLMs using [Petri]
 
 ## Installation
 
+### Option 1: Add as a marketplace (recommended)
+
 ```bash
-claude plugins add k3nnethfrancis/machine-psychology-fieldkit
+# Add the repo as a marketplace
+claude plugin marketplace add https://github.com/k3nnethfrancis/machine-psychology-fieldkit
+
+# Install the plugin
+claude plugin install machine-psychology-fieldkit
 ```
+
+### Option 2: Clone and load locally
+
+```bash
+# Clone the repo
+git clone https://github.com/k3nnethfrancis/machine-psychology-fieldkit.git
+
+# Run Claude Code with the plugin directory
+claude --plugin-dir /path/to/machine-psychology-fieldkit
+```
+
+### Verify installation
+
+```bash
+claude plugin list
+```
+
+You should see `machine-psychology-fieldkit` in the list.
 
 ## Prerequisites
 
